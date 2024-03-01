@@ -6,5 +6,5 @@ Thanks, that you're interested in our WorldSystem plugin
     <img src="https://img.shields.io/github/license/Argantiu/WorldSystem-Updated" />
     <img src="https://img.shields.io/github/contributors/Argantiu/WorldSystem-Updated" />
     <img src="https://img.shields.io/github/issues-raw/Argantiu/WorldSystem-Updated" />
-    <img src="https://img.shields.io/tokei/lines/github/Argantiu/WorldSystem-Updated?&style=flat&label=Lines%20of%20Code" />
+    <img src="https://img.shields.io/github/repo-size/Argantiu/WorldSystem-Updated" />
 </div>
