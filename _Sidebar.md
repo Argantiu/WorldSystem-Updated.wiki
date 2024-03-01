@@ -1,9 +1,8 @@
-<div align="center">
-
-<img src="https://github.com/CrazyCloudCraft/worldsystem-depecated/raw/master/.github/Worldsystemlogo_V24X.png" width="700" alt="WorldSystem">
-
+<p align="center">
+    <img src="https://github.com/CrazyCloudCraft/worldsystem-depecated/raw/master/.github/Worldsystemlogo_V24X.png" width="700" alt="WorldSystem"> 
+<p align="center">
 » <a href="https://github.com/Argantiu/WorldSystem-Updated/wiki">Main page</a> «
-
+</p>
 <h3 align="side"> Install & setup </h3>
    
 - [[Install the plugin|install]]
@@ -28,6 +27,9 @@
 - [[Contribute Code|contribute]]
 - [[Dev FAQ|dev-FAQ]]
   
-<h4> Wiki writers: </h4>  
-<a href="https://github.com/CrazyCloudCraft/">@CrazyCloudCraft</a>
-</div>
+<h4 align="center">
+Wiki writers:
+</h4>  
+<p align="center">
+  <a href="https://github.com/CrazyCloudCraft/">@CrazyCloudCraft</a>
+</p>
