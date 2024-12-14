@@ -39,7 +39,7 @@ He also wanted to focus more on programming and started a Training to become a p
   
 ***
 
-At the time of writing this report is 12 December 2024.  
+At the time of writing, this report is 12 December 2024.  
 RedstoneFuture has much work to do and got behind his time plan.  
 
 He and I (CrazyCloudCraft) planned to split the Discord server to separate WorldSystem and MissileWars from each other and have more control over a new discord server, because we both don't have owner access to the old one.  
@@ -64,4 +64,4 @@ I think if we would do that, we could provide much better support for the commun
 Yes, working as a team could also slow plugin updates down. But we are at the moment much slower, than with a team.  
 
 
-Dear reader, please be calm. We don't do these changes immeaditly, but I hope that we will start to get better in 2025.
+Dear reader, please be calm. We don't do these changes immediately, but I hope that we will start to get better in 2025.
