@@ -62,3 +62,6 @@ I (CrazyCloudCraft) would like to make and see following changes for the future:
   
 I think if we would do that, we could provide much better support for the community than right now and be more professional.  
 Yes, working as a team could also slow plugin updates down. But we are at the moment much slower, than with a team.  
+
+
+Dear reader, please be calm. We don't do these changes immeaditly, but I hope that we will start to get better in 2025.
