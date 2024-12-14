@@ -1,7 +1,4 @@
 <div align="center">
-
-> Only covers v2.4.20 and above.  
-> In old versions are some features missing.
 <img src="https://github.com/Argantiu/WorldSystem-Updated/raw/master/.github/Worldsystemlogo_renewed.png" width="600" alt="WorldSystem">
 
 » [[Main page|Home]] «
