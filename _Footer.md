@@ -1,5 +1,5 @@
 © 2024 - 2099
-<a href="https://github.com/Argantiu">Cycodly Development</a><br>
+<a href="https://github.com/Argantiu">Argantiu Development</a><br>
 Thanks, that you're interested in our WorldSystem plugin
 
 <div align="center">
