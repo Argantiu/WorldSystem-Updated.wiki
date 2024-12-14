@@ -23,7 +23,7 @@
 <h3> Development </h3>
   
 - [[Contribute code|Contribute]]
-- [[Dev FAQ|Dev-FAQ]]
+- [[Dev & Update FAQ|Dev-FAQ]]
 - [[Plugin API|Plugin-API]]
 <!-- ###############################################
 
