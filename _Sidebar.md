@@ -18,7 +18,7 @@
   
 - [[Commands]]
 - [[FAQ]]
-- [[Common issues|knownissues]]
+- [[Known issues|knownissues]]
 
 <h3> Development </h3>
   
