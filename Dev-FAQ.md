@@ -35,4 +35,30 @@ He announced, that he want to make a complete rewrite of the MissileWars plugin,
 And CrazyCloudCraft is the maintainer of WorldSystem since September 2022.  
 He unofficially thought about rewriting the plugin and created a repository for that, however he didn't work on it that much. 
 Because he also had a Minecraft server network at that time that didn't work as planned and lost all his team members, he decided to shut his network off.  
+He also wanted to focus more on programming and started a Training to become a programmer.  
+  
+***
 
+At the time of writing this report is 12 December 2024.  
+RedstoneFuture has much work to do and got behind his time plan.  
+
+He and I (CrazyCloudCraft) planned to split the Discord server to separate WorldSystem and MissileWars from each other and have more control over a new discord server, because we both don't have owner access to the old one.  
+However, the discord server splitting never took place, and it's still the old Discord server.  
+  
+And I didn't come far with the WorldSystem plugin, because of the many bugs that the WorldSystem plugin has and the issue, that I'm still learning to program java (yes, I got better, but it will take a bit more time).  
+
+***
+  
+As you can see, there is much chaos going on here. That is quite normal for Minecraft plugin development.  
+  
+However, I think it's time for changing that. So that chaos can be reduced and updates will be much faster.  
+  
+I (CrazyCloudCraft) would like to make and see following changes for the future:  
+- At first, I wouldn't like to split the Discord server and plugin projects. Because it would just produce more work for him and me.  
+- I would like to change the discord support server, because we don't have owner access to the old one. (I already work on one that is able to provide better support with the newest standard available)
+- I would like to get the MissileWars and WorldSystem project under one organization on GitHub. That would make it easier to do changes on these Projects
+- I would like to get new team members that help to support, manage or program on these projects.  
+- I would like to make a wiki, that contains the MissileWars and WorldSystem at one place, to make documentation much easier.
+  
+I think if we would do that, we could provide much better support for the community than right now and be more professional.  
+Yes, working as a team could also slow plugin updates down. But we are at the moment much slower, than with a team.  
