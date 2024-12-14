@@ -1,35 +1,66 @@
-<p align="center">
-    <img src="https://github.com/CrazyCloudCraft/worldsystem-depecated/raw/master/.github/Worldsystemlogo_V24X.png" width="700" alt="WorldSystem"> 
-<p align="center">
-» <a href="https://github.com/Argantiu/WorldSystem-Updated/wiki">Main page</a> «
-</p>
-<h3 align="side"> Install & setup </h3>
+<div align="center">
+
+> Only covers v2.4.20 and above.  
+> In old versions are some features missing.
+<img src="https://github.com/Argantiu/WorldSystem-Updated/raw/master/.github/Worldsystemlogo_renewed.png" width="600" alt="WorldSystem">
+
+» [[Main page|Home]] «
+</div>
+<h3> Install & setup </h3>
    
-- [[Install the plugin|install]]
-  - [[Configuration|install#Configuration]]  
-  - [[config.yml|install#config.yml]]  
-  - [[settings.yml|install#settings.yml]]      
+- [[Installation]]
+- [[Configuration]]
   
-<h3 align="side"> Details </h3>  
+<h3> Details </h3>  
   
-- [[Setup world templates|How-to-set-a-template-World?]]
-- [[Placeholder we added|PlaceholderAPI-support]]
+- [[Setup world templates|Setup-world-templates]]
+- [[Use Placeholders|PlaceholderAPI-support]]
+- [[Change gamemode in a world|Change-gamemode]]
 
-<h3 align="side"> Informations </h3>
+<h3> Information </h3>
   
-- **[[Commands]]**
-- **[[FAQ]]**
-- **[[Common issues|knownissues]]**
-- **[[Servers with WorldSystem|servers-with-worldsystem]]**
+- [[Commands]]
+- [[FAQ]]
+- [[Common issues|knownissues]]
 
-<h3 align="side"> Development </h3>
+<h3> Development </h3>
   
-- [[Contribute Code|contribute]]
-- [[Dev FAQ|dev-FAQ]]
-  
-<h4 align="center">
-Wiki writers:
-</h4>  
+- [[Contribute code|Contribute]]
+- [[Dev FAQ|Dev-FAQ]]
+- [[Plugin API|Plugin-API]]
+<!-- ###############################################
+
+- [[|]]
+Code formattings:
+
+Little text in the center:
+
 <p align="center">
-  <a href="https://github.com/CrazyCloudCraft/">@CrazyCloudCraft</a>
+  <a>The text</a>
 </p>
+
+Titles in different size (center)
+
+<h3 align="center">
+Hi, i'm a title
+</h3>
+
+Pictures with link
+
+<p align="center">
+    <a href="https://my.link/">
+    <img src="https://pic.ture/pic.png" />
+</a>
+
+Pictures without link
+
+<p align="center">
+    <img src="https://pic.ture/pic.png" />
+</p>
+
+Pictures with width and alt
+
+<p align="center">
+    <img src="https://pic.ture/pic.png" width="150" alt="Best picture ever">
+</p>
+-->
