@@ -61,14 +61,13 @@ As you can see, there is much chaos going on here. That is quite normal for Mine
 However, I think it's time for changing that. So that chaos can be reduced and updates will be much faster.  
   
 I (CrazyCloudCraft) would like to make and see following changes for the future:  
-- At first, I wouldn't like to split the Discord server and plugin projects. Because it would just produce more work for him and me.  
+- At first, I would like to split the Discord server and plugin projects. Because it would just produce more work for him and me to work with the old server.  
 - I would like to change the discord support server, because we don't have owner access to the old one. (I already work on one that is able to provide better support with the newest standard available)
-- I would like to get the MissileWars and WorldSystem project under one organization on GitHub. That would make it easier to do changes on these Projects
-- I would like to get new team members that help to support, manage or program on these projects.  
-- I would like to make a wiki, that contains the MissileWars and WorldSystem at one place, to make documentation much easier.
+- I would like to split the MissileWars and WorldSystem project.
+- I would like to get new team members that help to support, manage or program on the WorldSystem projects.
+- I would like to make a wiki, that contains the WorldSystem at one place, to make documentation much easier.
   
 I think if we would do that, we could provide much better support for the community than right now and be more professional.  
 Yes, working as a team could also slow plugin updates down. But we are at the moment much slower, than with a team.  
-
 
 Dear reader, please be calm. We don't do these changes immediately, but I hope that we will start to get better in 2025.
