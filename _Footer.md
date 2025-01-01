@@ -3,8 +3,14 @@
 Thanks, that you're interested in our WorldSystem plugin
 
 <div align="center">
-    <img src="https://img.shields.io/github/license/Argantiu/WorldSystem-Updated" />
-    <img src="https://img.shields.io/github/contributors/Argantiu/WorldSystem-Updated" />
-    <img src="https://img.shields.io/github/issues-raw/Argantiu/WorldSystem-Updated" />
+    <a href="https://github.com/Argantiu/WorldSystem-Updated?tab=GPL-3.0-1-ov-file">
+      <img src="https://img.shields.io/github/license/Argantiu/WorldSystem-Updated" />
+    </a>
+    <a href="https://github.com/Argantiu/WorldSystem-Updated/graphs/contributors">
+      <img src="https://img.shields.io/github/contributors/Argantiu/WorldSystem-Updated" />
+    </a>
+    <a href="https://github.com/Argantiu/WorldSystem-Updated/issues">
+      <img src="https://img.shields.io/github/issues-raw/Argantiu/WorldSystem-Updated" />
+    </a>
     <img src="https://img.shields.io/github/repo-size/Argantiu/WorldSystem-Updated" />
 </div>
