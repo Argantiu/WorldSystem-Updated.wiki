@@ -1,8 +1,5 @@
-> [!CAUTION]
-> <i>This feature is broken and doesn't work at the moment.</i>
-
 #### To use following placeholders you need:
-- WorldSystem 2.4.4.2 or higher
+- WorldSystem 2.4.39 or higher
 - PlaceholderAPI
 
 |Placeholder|Description|
