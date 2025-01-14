@@ -43,7 +43,7 @@ If a confirmation is needed before auto-update.
 contact_authserver: true
 ```
 Whether WorldSystem should contact the Mojang auth server.  
-If set to false, some unknown player names will not be displayed in the ´gui´ or in `/ws info`.
+If set to false, some unknown player names will not be displayed in the `gui` or in `/ws info`.
 ```yml
 spawn:
   gamemode: 2
@@ -57,7 +57,7 @@ spawn:
     pitch: 0
 ```
 Location to which the player is teleported when leaving a WorldSystem world.  
-This is usually a lobby or a hub. The `gamemode' has the following options:
+This is usually a lobby or a hub. The `gamemode` has the following options:
 - `0` Survival
 - `1` Creative
 - `2` Adventure
