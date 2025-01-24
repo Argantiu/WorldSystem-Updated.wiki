@@ -2,9 +2,6 @@ As you probably have seen, there are different versions of WorldSystem available
 - The original WorldSystem plugin, maintained by Trainerlord aka Daniel Byomujuni.
 - The WorldSystem-Updated plugin maintained by CrazyCloudCraft (this version here)
 ***
-> [!NOTE]
-> This is the first version of this Article, there might be language issues until my proofreader reads it.
-
 
 WorldSystem was created in 2011 by Butzlabben aka Daniel Nägele, he also created other Minecraft plugins at that time like [MissileWars](https://github.com/RedstoneFuture/missilewars).  
 At that time, many people didn't like the concept of WorldSystem because of performance issues.   
@@ -60,10 +57,10 @@ As you can see, there is a lot of chaos going on here. This is normal for Minecr
   
 However, I think it's time to change that. So that the chaos can be reduced and updates will be much faster.  
   
-I (CrazyCloudCraft) would like to make the following changes for the future:  
-- First, I would like to split the discord server and plugin projects. Because it would just produce more work for him and me to work with the old server.  
-- I want to change the discord support server because we don't have owner access to the old one. (I am already working on one that can provide better support with the latest standard available)
-- I want to split the MissileWars and WorldSystem projects.
+We would like to make the following changes for the future:  
+- We want to split the MissileWars and WorldSystem projects.
+- We want to change the discord support server because we don't have owner access to the old one. (I am already working on one that can provide better support with the latest standard available)
+
 - I would like to get new team members to help support, manage, or code the WorldSystem projects.
 - I would like to create a wiki that contains the WorldSystem in one place to make documentation much easier.
   
