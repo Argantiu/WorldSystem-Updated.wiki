@@ -8,6 +8,7 @@
 > Version `2.4.38` and higher require **Java 21** to run.  
 > Use `v2.4.12` for **1.12** and below  
 > Use `v2.4.20` and higher for **1.13** and above  
+> We recommend to use the latest version
 
 > [!WARNING]
 > Do not install WorldEdit if you have FAWE installed!  
