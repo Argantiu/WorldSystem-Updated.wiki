@@ -1,5 +1,5 @@
 #### How to set a template World?
-Most users of WorldSystem don't want to use the standard worlds and want to add their own.
+Most users of WorldSystem don't want to use the standard worlds and want to add their own.  
 In the following, I will explain how to do this.
 
 ### 1. Preparing
@@ -13,7 +13,7 @@ In my example, I have two different worlds in that folder called `Flatmap` and `
 
 ### 2. Configuring
 ***
-After we have done this, we have configured them so that WorldSystem can use them.
+After we have done this, we have configured them so that WorldSystem can use them.  
 Open the config.yml with a text-editor or like me in the terminal via nano.
 ```yml
 [...]
@@ -29,7 +29,8 @@ worldtemplates:
       cost: 100
 [...]
 ```
-Under `templates:` you can set template worlds. In my case, Flatmap & Watermap:
+Under `templates:` you can set template worlds.  
+In my case, Flatmap & Watermap:
 ```yml
 [...]
 worldtemplates:
@@ -42,7 +43,8 @@ worldtemplates:
       name: 'Watermap'
 [...]
 ```
-After this, we can decide, whether the player is allowed to choose from the given templates. If you want your players to be allowed to choose the template change following:
+After this, we can decide, whether the player is allowed to choose from the given templates.  
+If you want your players to be allowed to choose the template change following:
 ```yml
 [...]
 worldtemplates:
@@ -50,8 +52,8 @@ worldtemplates:
 [...]
 ```
 
-After we have done this, we are almost done.
-We only have to tell WorldSystem the default world, the player gets when `multichoose` is set to `false`.
+After we have done this, we are almost done.  
+We only have to tell WorldSystem the default world, the player gets when `multichoose` is set to `false`.  
 We just have to put the name of the world under the point default.
 ```yml
 [...]
