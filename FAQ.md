@@ -38,7 +38,7 @@ And of course players can remove other players with `/ws delmember <player>`
 
 #### `Q:` Can I control, what world a player gets?
 > [!TIP]
-Well, you can set up [[World Templates|Setup-world-templates]. And with permissions you can give specific groups a world.
+Well, you can set up [[World Templates|Setup-world-templates]]. And with permissions you can give specific groups a world.
 
 #### `Q:` Can players manage permissions in thier world?
 > [!TIP]
@@ -63,5 +63,5 @@ Um... no. There is no premium version of this plugin, because that would require
 It's not possible to provide premium support at this stage.  
 We see that a lot of people are upset because they paid for a plugin but didn't get the support they paid for. We don't like that.  
 Even if our plugin was premium, we wouldn't create forks or implement features just because a customer wants it.   
-You can see what features are in this plugin before you buy it.  
+You can see what features are in this plugin before you get it.  
 
