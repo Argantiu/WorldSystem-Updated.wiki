@@ -1,9 +1,3 @@
-> [!NOTE]
-> ###### - Put the worlds into worldsources folder  
-> ###### - Put the names in the config.yml under the point templates.  
-> ###### - Set multichoose in config.yml to true or false.  
-> ###### - Set the default world name under the point default. 
-
 #### How to set a template World?
 Most users of WorldSystem don't want to use the standard worlds and want to add their own.
 In the following, I will explain how to do this.
@@ -85,3 +79,9 @@ worldtemplates:
       name: 'OptionalMap'
 [...]
 ``` 
+
+> [!NOTE]
+> ###### - Put the worlds into worldsources folder  
+> ###### - Put the names in the config.yml under the point templates.  
+> ###### - Set multichoose in config.yml to true or false.  
+> ###### - Set the default world name under the point default. 
