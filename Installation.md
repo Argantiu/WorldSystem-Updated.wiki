@@ -1,7 +1,7 @@
 1. [Download WorldSystem](https://github.com/Argantiu/WorldSystem-Updated/releases)
 2. [Download FastAsyncWorldEdit](https://intellectualsites.github.io/download/fawe.html) if not already installed
 3. Put "WorldSystem.jar" and "FastAsyncWorldEdit.jar" into your <code>plugins</code> folder
-4. Reboot the server and WorldEdit will generate all necessary files.
+4. Reboot the server and the plugin(s) will generate all necessary files.
 
 > [!NOTE]
 > Version `2.4.20` and higher require **Java 17** to run.  
