@@ -14,7 +14,7 @@ worldfolder: 'plugins/WorldSystem/Worlds'
 ```
 Sometimes you don't want the worlds to be saved in your `plugins' folder. This option allows you to change that.  
 > [!CAUTION]
-> ###### <i>This feature might get removed</i>
+> ###### <i>The feature above might get removed</i>
 ```yml
 language: en
 ```
