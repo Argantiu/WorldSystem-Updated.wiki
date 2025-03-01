@@ -1,6 +1,6 @@
 © 2024 - 2099
 <a href="https://github.com/Argantiu">Argantiu Development</a><br>
-Thanks, that you're interested in our WorldSystem plugin
+Thanks, that you're interested in the WorldSystem plugin
 
 <div align="center">
     <a href="https://github.com/Argantiu/WorldSystem-Updated?tab=GPL-3.0-1-ov-file">
