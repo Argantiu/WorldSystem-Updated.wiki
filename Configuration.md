@@ -12,9 +12,7 @@ You can change the prefix that is displayed before each message from this plugin
 ```yml
 worldfolder: 'plugins/WorldSystem/Worlds'
 ```
-Sometimes you don't want the worlds to be saved in your `plugins' folder. This option allows you to change that.  
-> [!CAUTION]
-> ###### <i>The feature above might get removed</i>
+Sometimes you don't want the worlds to be saved in your `plugins` folder. This option allows you to change that.  
 ```yml
 language: en
 ```
@@ -73,7 +71,7 @@ Time in seconds until a request expires.
 > _Please look into our [[FAQ]] first, before you continue with optimization!_  
 <a id="load_worlds_async" /></br>  
 ```yml
-load_worlds_async: true
+load_worlds_async: false
 ```
 If WorldSystem should load the worlds async if possible (FAWE installed) 
 ```yml
@@ -94,9 +92,9 @@ lagsystem:
     period_in_minutes: 5
 ```
 The lag system helps to reduce lags.  
-`period_in_seconds` sets how often will be checked for entities in seconds  
-`entities_per_world` sets maximal allowed entities per world  
-`garbagecollector`sets how often will be unused ram be cleared  
+- `period_in_seconds` sets how will often be checked for entities in seconds  
+- `entities_per_world` sets maximal allowed entities per world  
+- `garbagecollector`sets how often will be unused ram be cleared  
 ```yml
 database:
   type: sqlite
@@ -137,4 +135,66 @@ Under that point, you can configure your MySQL connection if you have one.
   
 ### World
 ***
-Still in work ;)
+```yml
+survival: false
+```
+If `survival` is set to `true` nobody can teleport or change their gamemode in a WorldSystem world.  
+Players that have the permission: `ws.gamemode` or/and `ws.tp.*` set to `true` will not be affected.  
+```yml
+spawn_teleportation: true
+```
+Players will be teleported to the spawn on join if set to `true`
+```yml
+worldspawn:
+  use_last_location: true
+  use: false
+  spawnpoint:
+    x: 0
+    y: 20
+    z: 0
+    yaw: 0
+    pitch: 0
+```
+Sets the default spawn point if a player joins a WorldSystem world
+> [!WARNING]  
+> **use_last_location option might not work, we are already on the way to fix that**
+
+```yml
+worldtemplates:
+```
+Well, to set up simple world templates go [[here|Setup-world-templates]]
+```yml
+generator:
+  seed: 0
+  environment: NORMAL 
+  type: NORMAL 
+  generator: ''
+```
+> [!IMPORTANT]  
+> **the generator option is part of the world template feature**  
+Option to generate customized worlds for random world generation instead of world copies
+```yml
+seed: 0 
+```
+With that, you can set a specific world seed that should be used.  
+To disable it, you can set it to `0`.
+```yml
+environment: NORMAL
+```
+Here you can set what dimension that world should be.  
+Available options are:  
+- `NORMAL` - Overworld
+- `NETHER` - Nether
+- `THE_END`- End
+```yml
+type: NORMAL
+```
+Type of the world generator:
+- `NORMAL` > Default world
+- `FLAT` > Flat world
+- `AMPLIFIED` > Amplified world
+- `LARGE_BIOMES` > World with large biomes
+```yml
+generator: ''
+```
+Put in here the name of a generator, if you have a generator plugin installed (like voidgen or iris)
