@@ -171,7 +171,8 @@ generator:
   generator: ''
 ```
 > [!IMPORTANT]  
-> **the generator option is part of the world template feature**  
+> **The generator option is part of the world template feature**  
+  
 Option to generate customized worlds for random world generation instead of world copies
 ```yml
 seed: 0 
