@@ -19,7 +19,7 @@ Permission: `none`
 /ws sethome
 ```
 Sets a specific home in thier WorldSystem world.
-> [!INFORMATION]
+> [!CAUTION]  
 > Command disabled.  
 
 Permission: `ws.sethome`
