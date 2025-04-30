@@ -20,3 +20,4 @@
 ## Optional add-ons
 - If you want money/payment options, you need to install [Vault](https://www.spigotmc.org/resources/34315)
 - If you want to use placeholders, you need to install [PlaceholderAPI](https://www.spigotmc.org/resources/6245/)
+- If you want to use the async world load option, you need to install [Chunky](https://modrinth.com/plugin/chunky/versions?l=spigot&l=paper)
