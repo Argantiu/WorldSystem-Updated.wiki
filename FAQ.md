@@ -5,7 +5,9 @@
 
 #### `Q:` How to enable the creation of WorldSystem worlds asynchronously?
 > [!TIP]  
-For that, you need to install [[FastAsyncWorldEdit|Installation]] and you need to set `load_worlds_async: true` in [[config.yml|Configuration#load_worlds_async]] in v2.4.40 you also need to install Chunky.
+For that, you need to install [[FastAsyncWorldEdit|Installation]] and you need to set `load_worlds_async: true` in [[config.yml|Configuration#load_worlds_async]] 
+
+in v2.4.40 you also need to install Chunky.
 
 #### `Q:` How to set world templates?
 > [!TIP]  
