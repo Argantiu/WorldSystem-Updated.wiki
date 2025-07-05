@@ -7,7 +7,7 @@ In the following, I will explain how to do this.
 First, you need to put your Minecraft worlds that you want to use in `/plugins/WorldSystem/worldsources`.  
 That is the folder, that WorldSystem uses for the templates.
 
-![The worlds in right place](https://i.ibb.co/bRb4Y9L/worldtypes.png) 
+![The worlds in right place](https://raw.githubusercontent.com/Argantiu/WorldSystem-Updated/refs/heads/v2.4.40/.github/worldtypes.png) 
 
 In my example, I have two different worlds in that folder called `Flatmap` and `Watermap`.
 
