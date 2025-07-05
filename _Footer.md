@@ -1,4 +1,4 @@
-© 2024 - 2099
+© 2025
 <a href="https://github.com/Argantiu">Cycodly Development</a><br>
 Thanks, that you're interested in the WorldSystem plugin
 
