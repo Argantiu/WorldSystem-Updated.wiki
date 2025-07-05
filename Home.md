@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/CrazyCloudCraft/worldsystem-depecated/raw/master/.github/Worldsystemlogo_V24X.png" width="700" alt="WorldSystem">
+<img src="https://raw.githubusercontent.com/Argantiu/WorldSystem-Updated/refs/heads/v2.4.40/.github/Worldsystemlogo_V24X.png" width="700" alt="WorldSystem">
 
 <h3 align="center"> Welcome to the WorldSystem wiki! </h3><br>
 » <a href="https://www.spigotmc.org/resources/49756/">Old Spigot Page</a> «<br><br>
