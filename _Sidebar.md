@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://github.com/Argantiu/WorldSystem-Updated/raw/master/.github/Worldsystemlogo_renewed.png" width="600" alt="WorldSystem">
+<img src="https://raw.githubusercontent.com/Argantiu/WorldSystem-Updated/refs/heads/v2.4.40/.github/Worldsystemlogo_renewed.png" width="600" alt="WorldSystem">
 
 » [[Main page|Home]] «
 </div>
